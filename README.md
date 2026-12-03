@@ -2,7 +2,7 @@
 
 Shrink JPG, PNG & WebP images up to 90% smaller — **without uploading them anywhere**. Everything runs in your browser, so your photos never leave your device.
 
-**Live demo:** https://image-compressor.vercel.app/
+**Live demo:** https://image-compressor-dilawars-projects-825d5766.vercel.app/
 
 ## Features
 
